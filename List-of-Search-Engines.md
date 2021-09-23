@@ -8,6 +8,7 @@
 
 # D
 * https://duckduckgo.com/
+  - https://duckduckgo.com/api
 
 # E
 * https://www.excite.com/
