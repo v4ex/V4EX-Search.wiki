@@ -1,0 +1,24 @@
+# A
+* https://www.aol.co.uk/
+* https://www.ask.com/
+
+# B
+* https://www.baidu.com/
+* https://www.bing.com/
+
+# D
+* https://duckduckgo.com/
+
+# E
+* https://www.excite.com/
+
+# G
+* https://www.google.com/
+
+# W
+* https://www.wolframalpha.com/
+
+# Y
+* https://www.yahoo.com/
+* https://yandex.com/
+
