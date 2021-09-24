@@ -24,5 +24,3 @@
 * https://www.yahoo.com/
 * https://www.yandex.com/
 
-# References
-* https://en.wikipedia.org/wiki/List_of_search_engines
