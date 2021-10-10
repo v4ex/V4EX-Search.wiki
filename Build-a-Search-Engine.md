@@ -6,6 +6,8 @@ Curated List of "Build a Search Engine"
 * https://towardsdatascience.com/how-to-build-a-search-engine-9f8ffa405eac
 
 ## Other Articles
+* https://towardsdatascience.com/supercharging-word-vectors-be80ee5513d
+* https://towardsdatascience.com/fuzzy-matching-at-scale-84f2bfd0c536
 
 
 # Top 10 Answers
